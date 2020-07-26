@@ -7,7 +7,7 @@
     <authors>STATIC</authors>
     <owners>Automatic</owners>
     <summary>MANUAL</summary>
-    <description>Automatically generated from README.md</description>
+    <description>Automatically generated from [README.md](README.md)</description>
     <packageSourceUrl>Automatic</packageSourceUrl>
 
     <projectUrl>MANUAL</projectUrl>
@@ -24,7 +24,7 @@
 <!-- some way to automate this value? 
        URL must include commit or icon cannot change 
        could consolidate all current package icons -->
-    <iconUrl>https://cdn.rawgit.com/dtgm/chocolatey-packages/COMMIT-SHA1/icons/{{PackageName}}.png</iconUrl>
+    <iconUrl>Automatc, the png needs to be in the icons folder</iconUrl>
 
 <!-- typically just append <authors> element after © symbol -->
     <copyright>© </copyright>
