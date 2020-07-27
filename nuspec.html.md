@@ -1,3 +1,4 @@
+```
 <?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
@@ -68,3 +69,4 @@
     <file src="tools\**" target="tools" />
   </files>
 </package>
+```
