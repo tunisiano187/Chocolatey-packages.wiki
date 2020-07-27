@@ -1,3 +1,11 @@
+The full idea is to create a template with everything in it, and remove what's stil empty.
+
+here are the template explainations : https://github.com/chocolatey/choco/wiki/How-To-Create-Custom-Package-Templates#example
+
+The template generator : https://github.com/chocolatey/choco/tree/master/src/chocolatey/infrastructure.app/templates
+Here is the default template : https://github.com/ferventcoder/chocolatey-packages/blob/master/manual/default.template/templates/default.nuspec.template
+
+and this package can be used to check nuspec : https://chocolatey.org/packages/choco-nuspec-checker
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
@@ -70,3 +78,5 @@
   </files>
 </package>
 ```
+
+A blog post refering : https://chocolatey.org/blog/extending-chocolatey-packaging-at-walmart
