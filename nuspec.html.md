@@ -27,7 +27,7 @@ and this package can be used to check nuspec : https://chocolatey.org/packages/c
     <mailingListUrl>MANUAL</mailingListUrl>
 <!-- if freeware and no other URL available should be https://wikipedia.org/wiki/Freeware -->
     <licenseUrl>MANUAL</licenseUrl>
-    <tags>MANUAL</tags>
+    <tags>[Manual](Tags.md)</tags>
 <!-- when should this be true? -->
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
 
