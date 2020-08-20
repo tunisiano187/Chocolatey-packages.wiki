@@ -1,5 +1,6 @@
 Use of chocolatey environment variables
 
+```
 Environment.SetEnvironmentVariable("chocolateyPackageName", package.Id);
 Environment.SetEnvironmentVariable("packageName", package.Id);
 Environment.SetEnvironmentVariable("chocolateyPackageVersion", package.Version.to_string());
@@ -20,3 +21,4 @@ Environment.SetEnvironmentVariable("chocolateyInstallOverride", "true");
 if (configuration.NotSilent) {
 Environment.SetEnvironmentVariable("chocolateyInstallOverride", "true");
 }
+```
