@@ -3,3 +3,4 @@ Welcome to the Chocolatey-packages wiki!
 Here we have every rules that will be used for the packages
 
 [Rules for the nuspec](nuspec.html)
+[Rules for the ps1](ps1.html)
