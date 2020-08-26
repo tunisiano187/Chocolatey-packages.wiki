@@ -21,3 +21,4 @@ try {
   throw $_.Exception
 }
 ```
+Source : https://github.com/dtgm/chocolatey-packages/issues/132
