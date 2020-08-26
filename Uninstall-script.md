@@ -1,12 +1,12 @@
-Use this kind of uninstaller if the script is required
+#### Use this kind of uninstaller if the script is required
 
 ```
-$packageName    = $env:ChocolateyPackageName
-$fileType 		  = 'exe'
+$packageName      = $env:ChocolateyPackageName
+$fileType 	  = 'exe'
 $silentArgs 	  = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
-$validExitCodes = @(0)
-$unPath 		    = "HKLM:SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"
-$unPathx86 		  = "HKLM:SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall"
+$validExitCodes   = @(0)
+$unPath 	  = "HKLM:SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall"
+$unPathx86 	  = "HKLM:SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall"
 
 try {
   $osBitness = Get-ProcessorBits
