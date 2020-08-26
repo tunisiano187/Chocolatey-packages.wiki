@@ -1,3 +1,5 @@
+[Uninstall script](Uninstall-script)
+
 Use of chocolatey environment variables
 
 ```
