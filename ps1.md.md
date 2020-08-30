@@ -1,3 +1,4 @@
+[Detect OS type](detectostype.md)   
 [Uninstall script](Uninstall-script)
 
 Use of chocolatey environment variables
