@@ -17,7 +17,7 @@ and this package can be used to check nuspec : https://chocolatey.org/packages/c
     <authors>STATIC</authors>
     <owners>Automatic</owners>
     <summary>MANUAL</summary>
-    <description>Automatically generated from [README.md](README.md)</description>
+    <description>Automatically generated from README.md</description>
     <packageSourceUrl>Automatic</packageSourceUrl>
 
     <projectUrl>MANUAL</projectUrl>
@@ -27,7 +27,7 @@ and this package can be used to check nuspec : https://chocolatey.org/packages/c
     <mailingListUrl>MANUAL</mailingListUrl>
 <!-- if freeware and no other URL available should be https://wikipedia.org/wiki/Freeware -->
     <licenseUrl>MANUAL</licenseUrl>
-    <tags>[Manual](Tags.md)</tags>
+    <tags>Manual</tags>
 <!-- when should this be true? -->
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
 
@@ -69,7 +69,7 @@ and this package can be used to check nuspec : https://chocolatey.org/packages/c
       <dependency id="{{PackageName}}.install" version="[{{PackageVersion}}]" />
     </dependencies>
 
-<!-- other program dependency: 3.0 < keepass ≥ 2.09 -->
+<!-- other program dependency: 3.0 > keepass ≥ 2.09 -->
     <dependencies>
       <dependency id="keepass" version="[2.09, 3.0)" />
     </dependencies>
@@ -79,5 +79,7 @@ and this package can be used to check nuspec : https://chocolatey.org/packages/c
   </files>
 </package>
 ```
+[README.md](README.md)
+[Tags](Tags.md)
 
 A blog post refering : https://chocolatey.org/blog/extending-chocolatey-packaging-at-walmart
