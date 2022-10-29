@@ -5,3 +5,7 @@ function global:au_BeforeUpdate {
 }
 ```
 ---
+Replace line
+```
+(Get-Content $NuspecPath) -replace '<version>.*',"<version>0.0</version>" | Set-Content $NuspecPath
+```
