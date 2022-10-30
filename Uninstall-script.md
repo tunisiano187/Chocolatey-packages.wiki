@@ -1,6 +1,6 @@
 #### Use this kind of uninstaller if the script is required
 
-```
+```PowerShell
 $packageName      = $env:ChocolateyPackageName
 $fileType 	  = 'exe'
 $silentArgs 	  = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
