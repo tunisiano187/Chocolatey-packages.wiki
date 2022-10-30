@@ -3,7 +3,7 @@
 
 Use of chocolatey environment variables
 
-```
+```PowerShell
 Environment.SetEnvironmentVariable("chocolateyPackageName", package.Id);
 Environment.SetEnvironmentVariable("packageName", package.Id);
 Environment.SetEnvironmentVariable("chocolateyPackageVersion", package.Version.to_string());
