@@ -1,9 +1,13 @@
 use ControlSend In place of Send,SendRaw,SendInput,SendPlay,SendEvent
 
-`ControlSend [, Control, Keys, WinTitle, WinText, ExcludeTitle, ExcludeText]`
+```AutoHotkey
+ControlSend [, Control, Keys, WinTitle, WinText, ExcludeTitle, ExcludeText]
+```
 use ControlClick In place of Click,MouseClick,Send {Click},MouseClickDrag,MouseMove
 
-`ControlClick [, Control-or-Pos, WinTitle, WinText, WhichButton, ClickCount, Options, ExcludeTitle, ExcludeText]`
+```AutoHotkey
+ControlClick [, Control-or-Pos, WinTitle, WinText, WhichButton, ClickCount, Options, ExcludeTitle, ExcludeText]
+```
 
 $ for i in */tools/*.ahk; do grep -i '^\s*Send[ ,]\|SendRaw\|SendInput\|SendPlay\|SendEvent' $i -m1 -l; done
 
