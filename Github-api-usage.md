@@ -1,8 +1,8 @@
-```
+```PowerShell
 $Owner = $releases.Split('/') | Select-Object -Last 1 -Skip 3
 $repo = $releases.Split('/') | Select-Object -Last 1 -Skip 2
 ```
-```
+```PowerShell
 $tags = Get-GitHubRelease -OwnerName $Owner -RepositoryName $repo -Latest
 $urls = $tags.assets.browser_download_url | Where-Object {$_ -match ".exe$"}
 $url32 = $urls | Where-Object {$_ -match 'win32'}
