@@ -1,6 +1,6 @@
 ### This helps to detect the OS type
 
-```
+```PowerShell
 $osInfo = Get-CimInstance -ClassName Win32_OperatingSystem
 $osInfo.ProductType
 ```
