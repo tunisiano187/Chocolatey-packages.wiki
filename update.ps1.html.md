@@ -1,5 +1,5 @@
 ---
-```
+```PowerShell
 function global:au_BeforeUpdate {
   $Latest.Checksum32 = Get-RemoteChecksum $Latest.URL32
   Get-RemoteFiles -Purge -NoSuffix
@@ -14,6 +14,6 @@ function global:au_BeforeUpdate {
 ```
 ---
 Replace line
-```
+```PowerShell
 (Get-Content $NuspecPath) -replace '<version>.*',"<version>0.0</version>" | Set-Content $NuspecPath
 ```
