@@ -9,7 +9,9 @@ use ControlClick In place of Click,MouseClick,Send {Click},MouseClickDrag,MouseM
 ControlClick [, Control-or-Pos, WinTitle, WinText, WhichButton, ClickCount, Options, ExcludeTitle, ExcludeText]
 ```
 
+```Shell
 $ for i in */tools/*.ahk; do grep -i '^\s*Send[ ,]\|SendRaw\|SendInput\|SendPlay\|SendEvent' $i -m1 -l; done
+```
 
 - activetcl/tools/chocolateyUninstall.ahk
 - avgantivirusfree/tools/chocolateyInstall.ahk
@@ -30,7 +32,9 @@ $ for i in */tools/*.ahk; do grep -i '^\s*Send[ ,]\|SendRaw\|SendInput\|SendPlay
 - sumo/tools/sumoInstall.ahk
 - superantispyware/tools/chocolateyUninstall.ahk
 
+```Shell
 $ for i in */tools/*.ahk; do grep -i '^\s*Send[ ,]\|SendRaw\|SendInput\|SendPlay\|SendEvent' $i -m1 -H; done
+```
 
 - activetcl/tools/chocolateyUninstall.ahk:Send {Tab 2}{Space}
 - avgantivirusfree/tools/chocolateyInstall.ahk:Send, ^w
@@ -54,7 +58,9 @@ $ for i in */tools/*.ahk; do grep -i '^\s*Send[ ,]\|SendRaw\|SendInput\|SendPlay
 
 Send !d  ;Select the url
 
+```Shell
 $ for i in */tools/*.ahk; do grep -i '^\s*Click\|MouseClick\|Send[ ,]{Click}\|MouseClickDrag\|MouseMove'  $i -m1 -l; done
+```
 
 - soluto/tools/solutoUninstall.ahk
 - superorca/tools/chocolateyInstall.ahk
