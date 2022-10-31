@@ -17,3 +17,10 @@ Replace line
 ```PowerShell
 (Get-Content $NuspecPath) -replace '<version>.*',"<version>0.0</version>" | Set-Content $NuspecPath
 ```
+---
+Release Notes update
+```PowerShell
+		"$($Latest.PackageName).nuspec" = @{
+			"(\<releaseNotes\>).*?(\</releaseNotes\>)" = "`${1}$($Latest.ReleaseNotes)`$2"
+		}
+```
