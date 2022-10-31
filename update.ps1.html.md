@@ -24,3 +24,11 @@ Release Notes update
 			"(\<releaseNotes\>).*?(\</releaseNotes\>)" = "`${1}$($Latest.ReleaseNotes)`$2"
 		}
 ```
+and 
+```PowerShell
+$releaseNotes="https://github.com/$Owner/$repo/releases/tag/$($tags[0].tag_name)"
+```
++
+```PowerShell
+$Latest = @{ URL32 = $url32; Version = $version; ReleaseNotes = $releaseNotes }
+```
