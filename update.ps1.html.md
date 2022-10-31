@@ -22,7 +22,7 @@ Release Notes update
 ```PowerShell
 		"$($Latest.PackageName).nuspec" = @{
 			"(\<releaseNotes\>).*?(\</releaseNotes\>)"		= "`${1}$($Latest.ReleaseNotes)`$2"
-			"(\<copyright>\>IVPN.net).*?(\</releaseNotes\>)"	= "`${1}$((Get-Date).year)`$2"
+			"(\<copyright>\>).*?(\</releaseNotes\>)"	= "`${1}IVPN.net $((Get-Date).year)`$2"
 		}
 ```
 and 
