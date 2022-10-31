@@ -26,7 +26,7 @@ Release Notes update
 ```
 and 
 ```PowerShell
-$releaseNotes="https://github.com/$Owner/$repo/releases/tag/$($tags[0].tag_name)"
+$releaseNotes="https://github.com/$($Owner)/$($repo)/releases/tag/$($tags[0].tag_name)"
 ```
 +
 ```PowerShell
