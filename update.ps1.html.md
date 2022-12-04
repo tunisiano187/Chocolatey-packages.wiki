@@ -12,6 +12,14 @@ function global:au_BeforeUpdate {
   }
 }
 ```
+and
+```Powershell
+        ".\tools\VERIFICATION.txt" = @{
+          "(?i)(\s+x64:).*"                   = "`${1} $($Latest.URL64)"
+          "(?i)(Get-RemoteChecksum).*"        = "`${1} $($Latest.URL64)"
+          "(?i)(\s+checksum64:).*"            = "`${1} $($Latest.Checksum64)"
+        }
+```
 ---
 Replace line
 ```PowerShell
