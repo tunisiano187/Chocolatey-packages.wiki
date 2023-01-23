@@ -41,3 +41,16 @@ $releaseNotes="https://github.com/$($Owner)/$($repo)/releases/tag/$($tags[0].tag
 ```PowerShell
 $Latest = @{ URL32 = $url32; Version = $version; ReleaseNotes = $releaseNotes }
 ```
+
+
+## For version not updating, check checksum
+```PowerShell
+    $current_checksum = (Get-Item $PSScriptRoot\tools\chocolateyInstall.ps1 | Select-String '\bchecksum\b') -split "=|'" | Select-Object -Last 1 -Skip 1
+    if ($current_checksum.Length -ne 64) { throw "Can't find current checksum" }
+    $remote_checksum  = Get-RemoteChecksum $url
+    if ($current_checksum -ne $remote_checksum) {
+        Write-Host 'Remote checksum is different then the current one, forcing update'
+        $global:au_old_force = $global:au_force
+        $global:au_force = $true
+    }
+```
