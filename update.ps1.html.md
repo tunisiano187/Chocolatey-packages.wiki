@@ -54,3 +54,14 @@ $Latest = @{ URL32 = $url32; Version = $version; ReleaseNotes = $releaseNotes }
         $global:au_force = $true
     }
 ```
+
+
+## To exclude known updating errors
+```PowerShell
+    try {
+        update
+    } catch {
+        $ignore = "You cannot call a method on a null-valued expression."
+        if ($_ -match $ignore) { Write-Output $ignore; 'ignore' } else { throw $_ }
+    }
+```
