@@ -65,3 +65,5 @@ $Latest = @{ URL32 = $url32; Version = $version; ReleaseNotes = $releaseNotes }
         if ($_ -match $ignore) { Write-Output $ignore; 'ignore' } else { throw $_ }
     }
 ```
+
+[Get the version rom a file](https://github.com/tunisiano187/Chocolatey-packages/wiki/Version)
