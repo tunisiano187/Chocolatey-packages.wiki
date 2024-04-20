@@ -66,4 +66,4 @@ $Latest = @{ URL32 = $url32; Version = $version; ReleaseNotes = $releaseNotes }
     }
 ```
 
-[Get the version rom a file](https://github.com/tunisiano187/Chocolatey-packages/wiki/Version)
+[Get the version from a file](https://github.com/tunisiano187/Chocolatey-packages/wiki/Version)
