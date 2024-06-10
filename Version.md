@@ -1,5 +1,6 @@
 To get version from a file
 
 ```PowerShell
-$version=[System.Diagnostics.FileVersionInfo]::GetVersionInfo($File).FileVersion
+  . ..\..\scripts\Get-FileVersion.ps1
+  $FileVersion = Get-FileVersion $url32
 ```
